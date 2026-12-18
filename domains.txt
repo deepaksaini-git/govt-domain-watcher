@@ -1,0 +1,7 @@
+# Har line me ek domain likho (# se comment).
+# .gov.in aur .nic.in wale domains automatic skip ho jaate hain.
+# .com, .in, .org, .net, .co.in ya koi bhi aur TLD chalega. Ye sirf examples hain:
+sarkariresult.com
+freejobalert.com
+rojgarresult.com
+sarkariexam.com
